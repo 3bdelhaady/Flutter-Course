@@ -7,7 +7,7 @@ import 'profile_screen.dart';
 import 'squares_screen.dart';
 
 /// الشاشة الرئيسية: شريط ناف بار بخمسة أرقام،
-/// كل رقم بيفتح صفحة مختلفة.
+/// كل رقم بيفتح صفحة مختلفة، من الأسهل للأصعب.
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 
@@ -19,19 +19,19 @@ class _HomeScreenState extends State<HomeScreen> {
   int _selectedIndex = 0;
 
   static const List<Widget> _screens = [
-    ProfileScreen(),
-    CounterScreen(),
-    MatchesScreen(),
     CardScreen(),
     SquaresScreen(),
+    ProfileScreen(),
+    MatchesScreen(),
+    CounterScreen(),
   ];
 
   static const List<String> _titles = [
-    'بطاقة الزمالك',
-    'عداد النقاط',
-    'المباريات',
     'بطاقة البريد',
     'مربع داخل مربع',
+    'بطاقة الزمالك',
+    'المباريات',
+    'عداد النقاط',
   ];
 
   @override
@@ -49,11 +49,11 @@ class _HomeScreenState extends State<HomeScreen> {
         onDestinationSelected: (index) =>
             setState(() => _selectedIndex = index),
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.looks_one), label: 'الزمالك'),
-          NavigationDestination(icon: Icon(Icons.looks_two), label: 'العداد'),
-          NavigationDestination(icon: Icon(Icons.looks_3), label: 'المباريات'),
-          NavigationDestination(icon: Icon(Icons.looks_4), label: 'البطاقة'),
-          NavigationDestination(icon: Icon(Icons.looks_5), label: 'المربع'),
+          NavigationDestination(icon: Icon(Icons.looks_one), label: 'البطاقة'),
+          NavigationDestination(icon: Icon(Icons.looks_two), label: 'المربع'),
+          NavigationDestination(icon: Icon(Icons.looks_3), label: 'الزمالك'),
+          NavigationDestination(icon: Icon(Icons.looks_4), label: 'المباريات'),
+          NavigationDestination(icon: Icon(Icons.looks_5), label: 'العداد'),
         ],
       ),
     );
