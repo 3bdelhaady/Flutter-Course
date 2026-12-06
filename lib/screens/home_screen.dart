@@ -4,8 +4,9 @@ import 'card_screen.dart';
 import 'counter_screen.dart';
 import 'matches_screen.dart';
 import 'profile_screen.dart';
+import 'squares_screen.dart';
 
-/// الشاشة الرئيسية: شريط ناف بار بأربع أرقام،
+/// الشاشة الرئيسية: شريط ناف بار بخمسة أرقام،
 /// كل رقم بيفتح صفحة مختلفة.
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -22,6 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
     CounterScreen(),
     MatchesScreen(),
     CardScreen(),
+    SquaresScreen(),
   ];
 
   static const List<String> _titles = [
@@ -29,6 +31,7 @@ class _HomeScreenState extends State<HomeScreen> {
     'عداد النقاط',
     'المباريات',
     'بطاقة البريد',
+    'مربع داخل مربع',
   ];
 
   @override
@@ -50,6 +53,7 @@ class _HomeScreenState extends State<HomeScreen> {
           NavigationDestination(icon: Icon(Icons.looks_two), label: 'العداد'),
           NavigationDestination(icon: Icon(Icons.looks_3), label: 'المباريات'),
           NavigationDestination(icon: Icon(Icons.looks_4), label: 'البطاقة'),
+          NavigationDestination(icon: Icon(Icons.looks_5), label: 'المربع'),
         ],
       ),
     );

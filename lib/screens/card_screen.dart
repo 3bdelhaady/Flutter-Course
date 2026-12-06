@@ -10,19 +10,22 @@ class CardScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Padding(
-      padding: EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Divider(height: 15, indent: 60, endIndent: 60),
-          Card(
-            child: ListTile(
-              leading: Icon(Icons.email, size: 32),
-              title: Text(kEmail),
+    return const Center(
+      child: Padding(
+        padding: EdgeInsets.all(16),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Divider(height: 15, indent: 60, endIndent: 60),
+            Card(
+              child: ListTile(
+                leading: Icon(Icons.email, size: 32),
+                title: Text(kEmail),
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

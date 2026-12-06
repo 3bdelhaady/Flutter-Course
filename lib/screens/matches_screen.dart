@@ -15,50 +15,55 @@ Color matchColor(MatchResult result) {
 }
 
 /// صفحة 3: مباريات الزمالك في الدوري كمربعات ملونة،
-/// والمفتاح تحت المربعات.
+/// والمفتاح تحت المربعات، والمحتوى كله في نص الصفحة.
 class MatchesScreen extends StatelessWidget {
   const MatchesScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return SingleChildScrollView(
-      padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          const Text(
-            'مباريات الزمالك في الدوري هذا الموسم',
-            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-          ),
-          const SizedBox(height: 16),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final result in kLeagueResults) _MatchSquare(result: result),
-            ],
-          ),
-          const SizedBox(height: 24),
-          const Divider(),
-          const SizedBox(height: 8),
-          const Center(
-            child: Text(
-              'المفتاح',
-              style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            const Text(
+              'مباريات الزمالك في الدوري هذا الموسم',
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
             ),
-          ),
-          const SizedBox(height: 8),
-          const Wrap(
-            spacing: 20,
-            runSpacing: 8,
-            alignment: WrapAlignment.center,
-            children: [
-              _LegendItem(color: Color(0xFF2E7D32), label: 'فوز'),
-              _LegendItem(color: Color(0xFFC62828), label: 'خسارة'),
-              _LegendItem(color: Color(0xFFFF8F00), label: 'تعادل'),
-            ],
-          ),
-        ],
+            const SizedBox(height: 16),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final result in kLeagueResults)
+                  _MatchSquare(result: result),
+              ],
+            ),
+            const SizedBox(height: 24),
+            const Divider(),
+            const SizedBox(height: 8),
+            const Center(
+              child: Text(
+                'المفتاح',
+                style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
+              ),
+            ),
+            const SizedBox(height: 8),
+            const Wrap(
+              spacing: 20,
+              runSpacing: 8,
+              alignment: WrapAlignment.center,
+              children: [
+                _LegendItem(color: Color(0xFF2E7D32), label: 'فوز'),
+                _LegendItem(color: Color(0xFFC62828), label: 'خسارة'),
+                _LegendItem(color: Color(0xFFFF8F00), label: 'تعادل'),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }

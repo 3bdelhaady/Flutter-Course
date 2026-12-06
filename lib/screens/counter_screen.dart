@@ -43,8 +43,8 @@ class _CounterScreenState extends State<CounterScreen> {
                     child: TeamCounterCard(
                       name: 'الأهلي',
                       points: _ahlyPoints,
-                      color: const Color(0xFF455A64),
-                      tint: const Color(0xFFE1E6E9),
+                      color: const Color(0xFFC8102E),
+                      tint: const Color(0xFFF9DDE2),
                       onAdd: () => _changeAhly(1),
                       onRemove: () => _changeAhly(-1),
                     ),
@@ -54,8 +54,8 @@ class _CounterScreenState extends State<CounterScreen> {
                     child: TeamCounterCard(
                       name: 'الزمالك',
                       points: _zamalekPoints,
-                      color: const Color(0xFFC8102E),
-                      tint: const Color(0xFFF9DDE2),
+                      color: const Color(0xFF111111),
+                      tint: const Color(0xFFE4E4E4),
                       onAdd: () => _changeZamalek(1),
                       onRemove: () => _changeZamalek(-1),
                     ),
