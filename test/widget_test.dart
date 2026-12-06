@@ -14,19 +14,19 @@ void main() {
   testWidgets('شريط الناف بار بينقل بين الخمس صفحات', (WidgetTester tester) async {
     await tester.pumpWidget(const ZamalekApp());
 
-    await tester.tap(find.text('تاسك 2'));
+    await tester.tap(find.text('Task 2'));
     await tester.pumpAndSettle();
     expect(find.text('مربع داخل مربع'), findsOneWidget);
 
-    await tester.tap(find.text('تاسك 3'));
+    await tester.tap(find.text('Task 3'));
     await tester.pumpAndSettle();
     expect(find.text('نادي الزمالك'), findsOneWidget);
 
-    await tester.tap(find.text('تاسك 4'));
+    await tester.tap(find.text('Task 4'));
     await tester.pumpAndSettle();
     expect(find.text('مباريات الزمالك في الدوري هذا الموسم'), findsOneWidget);
 
-    await tester.tap(find.text('تاسك 5'));
+    await tester.tap(find.text('Task 5'));
     await tester.pumpAndSettle();
     expect(find.text('عداد النقاط'), findsOneWidget);
   });

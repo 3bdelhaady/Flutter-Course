@@ -49,11 +49,11 @@ class _HomeScreenState extends State<HomeScreen> {
         onDestinationSelected: (index) =>
             setState(() => _selectedIndex = index),
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.looks_one), label: 'تاسك 1'),
-          NavigationDestination(icon: Icon(Icons.looks_two), label: 'تاسك 2'),
-          NavigationDestination(icon: Icon(Icons.looks_3), label: 'تاسك 3'),
-          NavigationDestination(icon: Icon(Icons.looks_4), label: 'تاسك 4'),
-          NavigationDestination(icon: Icon(Icons.looks_5), label: 'تاسك 5'),
+          NavigationDestination(icon: Icon(Icons.looks_one), label: 'Task 1'),
+          NavigationDestination(icon: Icon(Icons.looks_two), label: 'Task 2'),
+          NavigationDestination(icon: Icon(Icons.looks_3), label: 'Task 3'),
+          NavigationDestination(icon: Icon(Icons.looks_4), label: 'Task 4'),
+          NavigationDestination(icon: Icon(Icons.looks_5), label: 'Task 5'),
         ],
       ),
     );
